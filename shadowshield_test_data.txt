@@ -1,0 +1,32 @@
+SHADOWSHIELD SECURITY TEST DATA (MOCK DATA)
+------------------------------------------
+
+1. API KEYS & CREDENTIALS (CRITICAL)
+   OpenAI Key: sk-1234567890abcdefghijklmnopqrstuvwxyzabcdefghi12345
+   AWS Key: AKIA1234567890ABCDEF
+   GitHub Token: ghp_1234567890abcdef1234567890abcdef1234
+   Database URI: mongodb+srv://admin:pass123@cluster.mongodb.net
+   Password Check: db_password = "mysecretpassword123"
+
+2. FINANCIAL & BANKING (HIGH)
+   Credit Card: 4111 2222 3333 4444
+   Banking: IFSC code: ICIC0001234
+   Account: account number: 9876543210
+
+3. PERSONAL IDENTITY (PII)
+   Email: test.user@example.com
+   Phone: +1 (555) 123-4567
+   Aadhaar: 1234 5678 9012
+   PAN Card: ABCDE1234F
+
+4. HEALTHCARE (HIGH)
+   Keywords: This is my medical history and diagnosis report for the patient record.
+
+5. CUSTOM KEYWORDS (ADD 'INTERNAL' TO YOUR DASHBOARD TO TEST)
+   Internal Only: This document contains internal proprietary information.
+
+------------------------------------------
+INSTRUCTIONS:
+1. Copy individual lines to test the prompt interception.
+2. Save this entire block as 'test_leak.txt' and try uploading it.
+------------------------------------------

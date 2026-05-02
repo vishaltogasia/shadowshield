@@ -1,0 +1,63 @@
+{
+  "manifest_version": 3,
+  "name": "ShadowShield - AI Data Protection",
+  "version": "1.0",
+  "description": "Prevents sensitive company information from being shared with unauthorized AI services.",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "permissions": [
+    "storage",
+    "activeTab",
+    "scripting"
+  ],
+  "host_permissions": [
+    "*://chatgpt.com/*",
+    "*://*.chatgpt.com/*",
+    "*://gemini.google.com/*",
+    "*://claude.ai/*",
+    "*://*.claude.ai/*",
+    "*://copilot.microsoft.com/*",
+    "*://perplexity.ai/*",
+    "*://*.perplexity.ai/*",
+    "*://blackbox.ai/*",
+    "*://*.blackbox.ai/*",
+    "*://kruti.ai/*",
+    "*://*.kruti.ai/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon128.png",
+      "48": "icons/icon48.png"
+    },
+    "default_popup": "popup.html",
+    "default_title": "ShadowShield Dashboard"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "*://chatgpt.com/*",
+        "*://*.chatgpt.com/*",
+        "*://gemini.google.com/*",
+        "*://claude.ai/*",
+        "*://*.claude.ai/*",
+        "*://copilot.microsoft.com/*",
+        "*://perplexity.ai/*",
+        "*://*.perplexity.ai/*",
+        "*://blackbox.ai/*",
+        "*://*.blackbox.ai/*",
+        "*://kruti.ai/*",
+        "*://*.kruti.ai/*"
+      ],
+      "css": ["styles/content.css"],
+      "js": ["scripts/scanner.js", "scripts/content.js"],
+      "run_at": "document_end"
+    }
+  ]
+}
